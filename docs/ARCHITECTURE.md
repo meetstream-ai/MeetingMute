@@ -40,7 +40,7 @@ The audio state comes from the Core Audio process list (`kAudioHardwarePropertyP
 - A native meeting app (Zoom, Teams, Slack, Webex, FaceTime and others) with audio input is a meeting.
 - The Zoom helper process `CptHost` is a meeting.
 - The FaceTime system services (`com.apple.avconferenced`, `com.apple.TelephonyUtilities`) are a meeting.
-- A browser with audio input is a meeting only when one of its window titles shows a call (for example "Meet - abc-defg-hij"). Voice search and dictation sites also use the microphone, thus a browser alone is not sufficient. The setting "Any browser microphone use is a meeting" removes this condition.
+- A browser with audio input is a meeting only when one of its window titles shows a call (for example "Meet - qhv-rnzw-ktp"). Voice search and dictation sites also use the microphone, thus a browser alone is not sufficient. The setting "Any browser microphone use is a meeting" removes this condition.
 - The shared WebKit process (`com.apple.WebKit.GPU`) counts as Safari or Orion.
 
 The state machine has two states: idle and in a meeting. A meeting starts after approximately one second of signal. It ends 30 seconds after the last signal, because a browser closes the microphone when the user mutes. After a meeting starts in a browser, it continues while that browser records, also on a different tab.

@@ -74,7 +74,7 @@ checkEqual(detect(["com.apple.CoreSpeech"])?.source, nil, "Hey Siri is not a mee
 checkEqual(detect(["com.granola.app"])?.source, nil, "a notetaker alone is not a meeting")
 checkEqual(detect(["com.google.Chrome.helper"], titles: ["Chrome": ["Inbox - Gmail"]])?.source, nil,
            "browser mic without a meeting tab")
-checkEqual(detect(["com.google.Chrome.helper"], titles: ["Chrome": ["Meet - abc-defg-hij"]])?.source, "Chrome",
+checkEqual(detect(["com.google.Chrome.helper"], titles: ["Chrome": ["Meet - qhv-rnzw-ktp"]])?.source, "Chrome",
            "Google Meet in Chrome")
 checkEqual(detect(["com.google.Chrome.helper"], anyBrowser: true)?.source, "Chrome", "any browser mic setting")
 checkEqual(detect(["com.apple.WebKit.GPU"], titles: ["Safari": ["Weekly sync | Microsoft Teams"]])?.source, "Safari",
